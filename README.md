@@ -7,8 +7,7 @@
 > billers, fetch outstanding bills, and pay them through a single standardized interface.
 >
 > All content here uses **generic/sample data only**. No client names, company names, or
-> confidential/production information are included. Dates and timelines are placeholders —
-> update `[Timeline]` before publishing.
+> confidential/production information are included.
 >
 > 📍 **New here?** [`docs/README.md`](./docs/README.md) is a documentation map answering "what is
 > this, how does it work, who's involved, what does it depend on" — with a recommended reading
@@ -83,8 +82,6 @@ across bill fetch accuracy, payment processing, and settlement reconciliation.
 - Focused test design on **biller-integration failure modes** — a category of defect largely
   outside the platform's own code, but still the platform's responsibility to handle gracefully
 - Logged, triaged, and tracked defects through their full lifecycle
-
-**Timeline:** `[Add Duration]`
 
 ---
 
